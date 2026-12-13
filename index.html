@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>أمين ناجي | Ameen Naji</title>
-<meta name="claude:search" content="A bilingual Arabic and English personal portfolio page for a senior full-stack software engineer. It shows a headshot, a career timeline, work experience, featured projects with live links, open-source tools, skills, education and contact links. Dark navy and white with a burgundy accent, right to left by default with an English switch. Also called a CV site, résumé page or developer profile.">
+<meta name="claude:search" content="A bilingual Arabic and English personal portfolio page for a senior full-stack software engineer. It shows a headshot, a career timeline, work experience, featured projects with screenshots and live links, open-source tools, skills, education and contact links. Dark navy and white with a burgundy accent, right to left by default with an English switch. Also called a CV site, résumé page or developer profile.">
 <meta name="description" content="Ameen Naji, Senior Full-Stack Software Engineer in Jeddah. SaaS, ERP and API integrations, web, mobile and DevOps. أمين ناجي، مهندس برمجيات Full-Stack أول في جدة.">
 <meta property="og:title" content="Ameen Naji | أمين ناجي">
 <meta property="og:description" content="Senior Full-Stack Software Engineer · SaaS, ERP & API integrations · Jeddah">
@@ -84,6 +84,12 @@ section:not(.alt) .card{background:var(--soft)}
 .links{display:flex;flex-wrap:wrap;gap:14px;font-size:15px;font-weight:600}
 .links a{color:var(--wine2);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
 .links a:hover{text-decoration:underline}
+.shot{display:block;aspect-ratio:16/10;border-radius:12px;overflow:hidden;background:var(--line);margin-bottom:6px}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+a.shot:hover img{transform:scale(1.03)}
+.shot.ph{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0e1a2e,#2c4670 60%,#8c1d32);color:#fff;font-weight:700;font-size:26px;text-align:center;padding:16px;line-height:1.3}
+.shot.ph small{display:block;font-size:13px;font-weight:500;opacity:.75;margin-top:6px}
+.card.feat .shot{margin-bottom:10px}
 .card.feat{grid-column:1/-1;background:var(--navy);color:#fff;border-color:var(--navy);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
 .card.feat p{color:#dfe6f1}.card.feat .kind{color:#f4a4b4}.card.feat .links a{color:#fff}
 .card.feat .chips span{background:#1d3050;color:#fff}
@@ -243,33 +249,54 @@ o:{ar:'المعهد البريطاني الحديث / مركز كامبريدج 
 b:{ar:['درّبت على قواعد البيانات (Oracle وSQL Server) والأنظمة المحاسبية وتطوير الويب','أعددت المواد التدريبية لبرامج تقنية المعلومات والبرمجيات'],en:['Taught databases (Oracle, SQL Server), accounting systems and web development','Wrote training material for IT and software courses']}}
 ];
 const PROJ=[
-{feat:1,k:{ar:'تطبيق جوال · عُمان',en:'Mobile app · Oman'},t:{ar:'هلا تاكسي',en:'Hala Taxi'},
+{feat:1,img:'hala-taxi',k:{ar:'تطبيق جوال · عُمان',en:'Mobile app · Oman'},t:{ar:'هلا تاكسي',en:'Hala Taxi'},
 p:{ar:'أول تطبيق عُماني شامل (Super App) للتنقل والتوصيل، يخدم الركاب والسائقين والمناديب وأصحاب المطاعم والمتاجر. صممته وطورته من البداية.',en:'The first Omani super-app for rides and delivery, serving riders, drivers, couriers and restaurant and store owners. I designed and developed it from the start.'},
-pts:{ar:['تطبيقات Flutter للعملاء والسائقين','خدمات خلفية بـ Java','خطوط نشر قابلة للتوسع'],en:['Flutter apps for riders and drivers','Java back-end services','Scalable deployment pipelines']},
+pts:{ar:['تطبيقات Flutter للعملاء والسائقين','حجز حسب فئة المركبة وحجز بالساعة','خدمات خلفية بـ Java وخطوط نشر قابلة للتوسع'],en:['Flutter apps for riders and drivers','Booking by vehicle class and by the hour','Java back-end services and scalable deployment pipelines']},
 s:['Flutter','Dart','Java','CI/CD'],l:[['open','https://htaxi.net/']]},
-{k:{ar:'منصة قانونية · الحج',en:'Legal platform · Hajj'},t:{ar:'درع الحج القانوني',en:'Hajj Shield'},
-p:{ar:'منصة تربط الحجاج بالمحامين، من بلاغ الطوارئ (SOS) حتى إغلاق القضية، مع تطبيقات للحاج ولوحة عمليات وواجهة برمجية.',en:'A platform that connects pilgrims with lawyers, from SOS report to case closure, with pilgrim apps, an operations dashboard and an API.'},
-s:['Flutter','Next.js','Laravel','TypeScript']},
-{k:{ar:'منتج خاص · محاسبة',en:'Own product · Accounting'},t:{ar:'المتمكن',en:'Motamkn'},
-p:{ar:'نظام محاسبي لسطح المكتب للصرافة والحوالات المالية، منتج أملكه وأطوّره.',en:'A desktop accounting system for currency exchange and remittance. A product I own and develop.'},
-s:['C#','.NET','WinForms','SQL Server']},
+{img:'24delivery',k:{ar:'عصر السحب · قيادة تقنية',en:'Clouds Era · Technical lead'},t:{ar:'منصة 24 Delivery',en:'24 Delivery'},
+p:{ar:'منصة توصيل لطلبات المطاعم والمتاجر، فيها ثلاثة تطبيقات مترابطة للعميل والمتجر ومندوب التوصيل، مع لوحة تحكم للإدارة.',en:'A delivery platform for restaurant and store orders, with three connected apps for customers, stores and couriers, plus an admin dashboard.'},
+s:['Mobile','Web','UI/UX'],l:[['open','https://24delivery.net/']]},
+{img:'safar-mamon',k:{ar:'عصر السحب · قيادة تقنية',en:'Clouds Era · Technical lead'},t:{ar:'سفر مأمون',en:'Safar Mamon'},
+p:{ar:'تطبيق وموقع لحجز تذاكر الطيران وباصات النقل البري، مع عدة بوابات دفع، للمسافرين ووكالات السفر.',en:'An app and website for booking flights and intercity bus tickets, with several payment gateways, built for travellers and travel agencies.'},
+s:['Mobile','Web','Payments'],l:[['open','https://safarmamon.com/']]},
+{img:'smart-tbt',k:{ar:'عصر السحب · قيادة تقنية',en:'Clouds Era · Technical lead'},t:{ar:'منصة SMART للتدريب',en:'SMART training platform'},
+p:{ar:'منصة تعليمية لتدريب العاملين في الشركات النفطية على السلامة، بمحتوى مرئي وكتب ومقالات، وتحويل النص إلى صوت بالذكاء الاصطناعي، وتقارير تفصيلية لدعم القرار.',en:'A learning platform that trains oil-company staff in safety, with videos, e-books and articles, AI text-to-speech and detailed reports for decision makers.'},
+s:['Mobile','Web','AI'],l:[['open','https://stbtksa.com/']]},
+{img:'bank-matajer',k:{ar:'عصر السحب · قيادة تقنية',en:'Clouds Era · Technical lead'},t:{ar:'بنك المتاجر',en:'Bank Al Matajer'},
+p:{ar:'متجر إلكتروني يجمع منتجات المتاجر في مكان واحد، بتطبيقات للعميل والمتجر ومندوب التوصيل، وقراءة المنتجات عبر رمز QR.',en:'A marketplace that brings many stores into one place, with apps for customers, stores and couriers, and QR product scanning.'},
+s:['Mobile','Web','QR']},
+{img:'sumou',k:{ar:'عصر السحب · قيادة تقنية',en:'Clouds Era · Technical lead'},t:{ar:'منصة سمو للتعليم',en:'Sumou Learning'},
+p:{ar:'منصة تعليمية سعودية تضم نخبة من المدربين، وتعتمد على بث الفيديو عبر Amazon.',en:'A Saudi e-learning platform featuring leading trainers, built on Amazon video streaming.'},
+s:['Web','Video streaming','UI/UX']},
+{img:'daffaq',k:{ar:'عصر السحب · قيادة تقنية',en:'Clouds Era · Technical lead'},t:{ar:'دفّاق نيوز',en:'Daffaq News'},
+p:{ar:'موقع إخباري عربي يقدم الأخبار والتحقيقات والتحليلات السياسية العالمية والعربية.',en:'An Arabic news site covering world and Arab news, investigations and political analysis.'},
+s:['Web','UI/UX'],l:[['open','https://daffaqnews.com/']]},
+{img:'motamkn',k:{ar:'منتج خاص · محاسبة',en:'Own product · Accounting'},t:{ar:'أنظمة المتمكن',en:'Motamkn Systems'},
+p:{ar:'مجموعة أنظمة مالية ومحاسبية وإدارية، منها نظام الصرافة والحوالات، راجعها فريق من المحاسبين القانونيين المعتمدين. منتج أملكه وأطوّره.',en:'A suite of financial, accounting and admin systems, including currency exchange and remittance, reviewed by certified accountants. A product I own and develop.'},
+s:['C#','.NET','WinForms','SQL Server'],l:[['open','https://motamkn-sa.com/']]},
 {k:{ar:'SaaS · قيد التطوير',en:'SaaS · In progress'},t:{ar:'المتمكن السحابي',en:'Motamkn Cloud'},
 p:{ar:'نظام ERP ومحاسبة سحابي جديد أبنيه من الصفر كمنتج SaaS للمنشآت.',en:'A new cloud ERP and accounting system I am building from scratch as a SaaS product for businesses.'},
 s:['SaaS','ERP','Laravel']},
+{k:{ar:'منصة قانونية · الحج',en:'Legal platform · Hajj'},t:{ar:'درع الحج القانوني',en:'Hajj Shield'},
+p:{ar:'منصة تربط الحجاج بالمحامين، من بلاغ الطوارئ (SOS) حتى إغلاق القضية، مع تطبيقات للحاج ولوحة عمليات وواجهة برمجية.',en:'A platform that connects pilgrims with lawyers, from SOS report to case closure, with pilgrim apps, an operations dashboard and an API.'},
+s:['Flutter','Next.js','Laravel','TypeScript']},
 {k:{ar:'ذكاء اصطناعي · سلامة',en:'AI · Workplace safety'},t:{ar:'Zero Hazard AI',en:'Zero Hazard AI'},
 p:{ar:'نظام رؤية حاسوبية يرصد مخالفات السلامة من كاميرات المواقع، مثل عدم ارتداء القفازات، ويرسل تنبيهات فورية مصنفة حسب الخطورة.',en:'A computer-vision system that spots safety violations on site cameras, such as missing gloves, and sends instant alerts ranked by severity.'},
 s:['Python','Computer Vision','Alerts']},
 {k:{ar:'موقع شركات · قيد التطوير',en:'Corporate site · In progress'},t:{ar:'ريادة التميز القابضة',en:'Rayadat Al-Tamayuz Holding'},
 p:{ar:'موقع إلكتروني ولوحة تحكم إدارية لمجموعة قابضة تضم 12 شركة.',en:'A website and admin dashboard for a holding group of 12 companies.'},
 s:['Next.js','TypeScript','Admin dashboard']},
-{k:{ar:'تجارة إلكترونية · ذكاء اصطناعي',en:'E-commerce · AI'},t:{ar:'منشئ متاجر سلة',en:'Salla Stores Builder'},
+{img:'salla-stores',k:{ar:'تجارة إلكترونية · ذكاء اصطناعي',en:'E-commerce · AI'},t:{ar:'منشئ متاجر سلة',en:'Salla Stores Builder'},
 p:{ar:'منشئ متاجر فوري بالذكاء الاصطناعي لتجار منصة سلة، مع خدمة تولّد خرائط مواقع متوافقة مع معايير Google.',en:'An instant AI store builder for Salla merchants, with a service that generates Google-compliant sitemaps.'},
 s:['TypeScript','Supabase','Vercel'],l:[['live','https://salla-stores.vercel.app'],['code','https://github.com/amenalseady11/sitemap-api']]},
 {k:{ar:'تطبيق جوال',en:'Mobile app'},t:{ar:'متتبع النفقات',en:'Expense Tracker'},
 p:{ar:'تطبيق جوال عربي لتسجيل الدخل والنفقات مع التصنيفات والملخصات الشهرية.',en:'An Arabic mobile app for logging income and expenses, with categories and monthly summaries.'},
 s:['TypeScript','React Native','Drizzle'],l:[['code','https://github.com/amenalseady11/expense-tracker']]},
+{img:'infrastructure',k:{ar:'عصر السحب · قيادة تقنية',en:'Clouds Era · Technical lead'},t:{ar:'شبكات وأنظمة أمنية للشركات',en:'Networks and security systems'},
+p:{ar:'تأسيس كاميرات المراقبة وأنظمة الحضور والبوابات الإلكترونية والإنذار والسنترال، وخادم سحابي لإدارة فروع المملكة. من الجهات: أبو داود، الزامل، موفنبيك جدة، وارتسيلا، العوالي العقارية.',en:'CCTV, attendance, electronic gates, alarms and PBX, plus a cloud server to manage branches across the Kingdom. Clients include Abudawood, Alzamil, Mövenpick Jeddah, Wärtsilä and Al-Awaly Real Estate.'},
+s:['CCTV','Access control','PBX','Networking']},
 {k:{ar:'أنظمة سابقة',en:'Earlier work'},t:{ar:'أنظمة ERP وتطبيقات جوال',en:'ERP systems and mobile apps'},
-p:{ar:'أنظمة محاسبة وصرافة وإدارة مدارس، وتطبيقات 24 Delivery وSTMA Store وBus Ticket.',en:'Accounting, currency-exchange and school-management systems, plus the 24 Delivery, STMA Store and Bus Ticket apps.'},
+p:{ar:'أنظمة محاسبة وصرافة وإدارة مدارس، وتطبيقات STMA Store وBus Ticket.',en:'Accounting, currency-exchange and school-management systems, plus the STMA Store and Bus Ticket apps.'},
 s:['C#','SQL Server','Flutter']}
 ];
 const OSS=[
@@ -302,9 +329,12 @@ const A=2006,Z=2027,span=Z-A;
 $('tl').innerHTML=JOBS.map(j=>{const st=(j.s-A)/span*100,w=(j.e-j.s)/span*100;return '<div class="row"><span>'+esc(j.short)+'</span><div class="track"><div class="bar'+(j.now?' now':'')+'" style="inset-inline-start:'+st.toFixed(2)+'%;width:'+w.toFixed(2)+'%"><span class="ltr">'+Math.floor(j.s)+'–'+(j.now?t.now:Math.round(j.e))+'</span></div></div></div>';}).join('')+'<div class="axis ltr" style="direction:'+t.dir+'"><span>2006</span><span>2011</span><span>2016</span><span>2021</span><span>2026</span></div>';
 $('jobs').innerHTML=JOBS.map(j=>'<article class="job"><div class="when"><b>'+esc(j.d[L][0])+' – '+esc(j.d[L][1])+'</b></div><div><h3>'+esc(j.t[L])+'</h3><div class="org">'+esc(j.o[L])+'</div><ul>'+j.b[L].map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div></article>').join('');
 $('proj').innerHTML=PROJ.map(p=>{const links=(p.l||[]).map(([k,u])=>'<a href="'+esc(u)+'" rel="noopener">'+esc(t[k])+'</a>').join('');
+const u0=(p.l||[]).find(x=>x[0]!=='code');
+const pic=p.img?'<img src="img/'+p.img+'.jpg" width="800" height="500" loading="lazy" alt="'+esc(p.t[L])+'">':'';
+const shot=p.img?(u0?'<a class="shot" href="'+esc(u0[1])+'" rel="noopener" aria-label="'+esc(p.t[L])+'">'+pic+'</a>':'<div class="shot">'+pic+'</div>'):'<div class="shot ph" aria-hidden="true"><span>'+esc(p.t[L])+'<small>'+esc(p.k[L])+'</small></span></div>';
 const body='<span class="kind">'+esc(p.k[L])+'</span><h3>'+esc(p.t[L])+'</h3><p>'+esc(p.p[L])+'</p>';
-if(p.feat)return '<article class="card feat"><div style="display:flex;flex-direction:column;gap:10px">'+body+(links?'<div class="links">'+links+'</div>':'')+'</div><div style="display:flex;flex-direction:column;gap:10px"><ul>'+p.pts[L].map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+chips(p.s)+'</div></article>';
-return '<article class="card">'+body+chips(p.s)+(links?'<div class="links">'+links+'</div>':'')+'</article>';}).join('');
+if(p.feat)return '<article class="card feat"><div style="display:flex;flex-direction:column;gap:10px">'+body+'<ul>'+p.pts[L].map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+chips(p.s)+(links?'<div class="links">'+links+'</div>':'')+'</div><div>'+shot+'</div></article>';
+return '<article class="card">'+shot+body+chips(p.s)+(links?'<div class="links">'+links+'</div>':'')+'</article>';}).join('');
 $('oss').innerHTML=OSS.map(o=>'<article class="card"><span class="kind">HTML · CSS · JavaScript</span><h3>'+esc(o.t[L])+'</h3><p>'+esc(o.p[L])+'</p><div class="links"><a href="https://amenalseady11.github.io/'+o.r+'/" rel="noopener">'+esc(t.live)+'</a><a href="https://github.com/amenalseady11/'+o.r+'" rel="noopener">'+esc(t.code)+'</a></div></article>').join('');
 $('sk').innerHTML=SK.map(([h,a])=>'<div><h3>'+esc(h[L])+'</h3>'+chips(a)+'</div>').join('');
 const ct=[['github',I.gh,C.github,'github.com/amenalseady11'],['whatsapp',I.wa,C.whatsapp,C.waText],['linkedin',I.li,C.linkedin,C.linkedin.replace(/^https?:\/\/(www\.)?/,'')],['instagram',I.ig,C.instagram,C.instagram.replace(/^https?:\/\/(www\.)?/,'')],['site',I.web,C.site,'clouds-sa.com']].filter(x=>x[2]);
