@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أمين ناجي | Ameen Naji</title>
+<meta name="claude:search" content="A bilingual Arabic and English personal portfolio page for a senior full-stack software engineer. It shows a headshot, a career timeline, work experience, featured projects with live links, open-source tools, skills, education and contact links. Dark navy and white with a burgundy accent, right to left by default with an English switch. Also called a CV site, résumé page or developer profile.">
+<meta name="description" content="Ameen Naji, Senior Full-Stack Software Engineer in Jeddah. SaaS, ERP and API integrations, web, mobile and DevOps. أمين ناجي، مهندس برمجيات Full-Stack أول في جدة.">
+<meta property="og:title" content="Ameen Naji | أمين ناجي">
+<meta property="og:description" content="Senior Full-Stack Software Engineer · SaaS, ERP & API integrations · Jeddah">
+<meta property="og:image" content="https://amenalseady11.github.io/ameen.jpg">
+<meta property="og:type" content="profile">
+<meta name="theme-color" content="#0e1a2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1a2e'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='%23fff' text-anchor='middle'%3EAN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#081120);--ink:light-dark(#0e1a2e,#eef2f8);--mute:light-dark(#4a5568,#a9b4c6);
+--navy:#0e1a2e;--navy2:#16263f;--wine:#8c1d32;--wine2:light-dark(#8c1d32,#e0607a);--soft:light-dark(#f3f5f9,#0f1b2e);--line:light-dark(#dde3ec,#22324c);
+--f:"IBM Plex Sans Arabic","Schibsted Grotesk",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html[lang=en]{--f:"Schibsted Grotesk","IBM Plex Sans Arabic",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 var(--f);overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;border-bottom:1px solid #22324c}
+header.top .wrap{display:flex;align-items:center;gap:16px;height:60px}
+.brand{font-weight:700;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;padding:8px 10px;border-radius:8px;font-size:15px;color:#c9d3e3}
+nav a:hover,nav a:focus-visible{background:#1d3050;color:#fff}
+.lang{flex:none;background:#fff;color:var(--navy);border:0;border-radius:999px;padding:0 16px;height:40px;font:600 14px var(--f);cursor:pointer}
+.lang:focus-visible,a:focus-visible{outline:3px solid #e0607a;outline-offset:2px}
+.hero{background:var(--navy);color:#fff;padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,54px);line-height:1.08;margin:0 0 10px;font-weight:700}
+.role{font-size:clamp(18px,2.2vw,22px);color:#dfe6f1;margin:0 0 6px;font-weight:500}
+.loc{color:#a9b4c6;margin:0 0 22px;font-size:15px}
+.hero p.sum{max-width:60ch;color:#dfe6f1;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid #3a4e6e}
+.btn.main{background:var(--wine);border-color:var(--wine);color:#fff}
+.btn svg{width:18px;height:18px}
+.photo{position:relative;justify-self:center;width:min(100%,360px)}
+.photo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:24px;border:6px solid #1d3050}
+.photo .tag{position:absolute;inset-inline-start:-14px;bottom:22px;background:var(--wine);color:#fff;padding:8px 14px;border-radius:10px;font-weight:600;font-size:14px;box-shadow:0 8px 24px #0006}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#22324c;border-top:1px solid #22324c}
+.figs div{background:var(--navy2);color:#fff;padding:22px 20px}
+.figs b{display:block;font-size:clamp(26px,3.4vw,36px);line-height:1.1}
+.figs span{color:#a9b4c6;font-size:14px}
+section{padding:72px 0}
+section.alt{background:var(--soft)}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;margin:0 0 8px}
+.lead{color:var(--mute);margin:0 0 36px;max-width:65ch}
+.tl{display:grid;gap:4px;margin-bottom:40px}
+.tl .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center;font-size:14px}
+.tl .track{position:relative;height:26px;background:var(--line);border-radius:6px}
+.tl .bar{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--navy);display:flex;align-items:center;padding:0 8px;color:#fff;font-size:12.5px;white-space:nowrap;overflow:hidden}
+:root[data-theme=dark] .tl .bar{background:#2c4670}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .tl .bar{background:#2c4670}}
+.tl .bar.now{background:var(--wine)}
+.tl .axis{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;margin-inline-start:162px}
+.jobs{display:grid;gap:18px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:24px 0;border-top:1px solid var(--line)}
+.job .when{color:var(--mute);font-size:15px}
+.job .when b{display:block;color:var(--ink);font-size:16px}
+.job h3{margin:0;font-size:20px;line-height:1.3}
+.job .org{color:var(--wine2);font-weight:600;margin:2px 0 10px}
+.job ul{margin:0;padding-inline-start:20px}
+.job li{margin:4px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
+section:not(.alt) .card{background:var(--soft)}
+.card .kind{font-size:13px;color:var(--wine2);font-weight:600}
+.card h3{margin:0;font-size:21px;line-height:1.25}
+.card p{margin:0;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.chips span{font-size:13px;padding:3px 10px;border-radius:999px;background:light-dark(#e7ecf4,#1a2a44);color:var(--ink);font-family:"Schibsted Grotesk",var(--f)}
+.links{display:flex;flex-wrap:wrap;gap:14px;font-size:15px;font-weight:600}
+.links a{color:var(--wine2);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.links a:hover{text-decoration:underline}
+.card.feat{grid-column:1/-1;background:var(--navy);color:#fff;border-color:var(--navy);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.card.feat p{color:#dfe6f1}.card.feat .kind{color:#f4a4b4}.card.feat .links a{color:#fff}
+.card.feat .chips span{background:#1d3050;color:#fff}
+.card.feat ul{margin:0;padding-inline-start:20px;color:#dfe6f1}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:28px}
+.skills h3{margin:0 0 10px;font-size:17px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.contact{background:var(--navy);color:#fff}
+.contact .lead{color:#c9d3e3}
+.cl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px}
+.cl a{display:flex;align-items:center;gap:14px;padding:18px;border:1px solid #2a3d5c;border-radius:14px;text-decoration:none;background:#13223a;min-height:64px}
+.cl a:hover,.cl a:focus-visible{border-color:#e0607a}
+.cl svg{width:26px;height:26px;flex:none}
+.cl b{display:block}.cl small{color:#a9b4c6;direction:ltr;unicode-bidi:isolate;display:block}
+footer{background:#060d19;color:#8693a8;font-size:14px;padding:22px 0}
+.ltr{direction:ltr;unicode-bidi:isolate}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.photo{grid-row:1;width:min(70%,260px)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.card.feat{grid-template-columns:1fr}}
+@media(max-width:640px){.job{grid-template-columns:1fr;gap:6px}.tl .row{grid-template-columns:96px minmax(0,1fr);font-size:12.5px}.tl .axis{margin-inline-start:108px}.two{grid-template-columns:1fr}section{padding:56px 0}nav{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header.top,.lang{display:none}.hero,.contact{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top" id="brand">أمين ناجي</a>
+<nav id="nav" aria-label="Sections"></nav>
+<button class="lang" id="lang" type="button" aria-label="Switch language">English</button>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1 id="name">أمين ناجي</h1>
+<p class="role" id="role"></p>
+<p class="loc" id="loc"></p>
+<p class="sum" id="sum"></p>
+<div class="cta" id="cta"></div>
+</div>
+<div class="photo"><img src="ameen.jpg" alt="Ameen Naji" width="560" height="560"><span class="tag" id="tag"></span></div>
+</div></div>
+<div class="figs" id="figs"></div>
+
+<section id="experience"><div class="wrap">
+<h2 id="h-exp"></h2><p class="lead" id="l-exp"></p>
+<div class="tl" id="tl" aria-hidden="true"></div>
+<div class="jobs" id="jobs"></div>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+<h2 id="h-proj"></h2><p class="lead" id="l-proj"></p>
+<div class="grid" id="proj"></div>
+</div></section>
+
+<section id="open-source"><div class="wrap">
+<h2 id="h-oss"></h2><p class="lead" id="l-oss"></p>
+<div class="grid" id="oss"></div>
+</div></section>
+
+<section id="skills" class="alt"><div class="wrap">
+<h2 id="h-sk"></h2><p class="lead" id="l-sk"></p>
+<div class="skills" id="sk"></div>
+</div></section>
+
+<section id="education"><div class="wrap two">
+<div class="card"><span class="kind" id="k-edu"></span><h3 id="edu-t"></h3><p id="edu-d"></p></div>
+<div class="card"><span class="kind" id="k-lng"></span><h3 id="lng-t"></h3><p id="lng-d"></p></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2 id="h-ct"></h2><p class="lead" id="l-ct"></p>
+<div class="cl" id="cl"></div>
+</div></section>
+</main>
+<footer><div class="wrap" id="foot"></div></footer>
+
+<script>
+{
+const I={
+gh:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>',
+wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.07.9.92-2.99-.2-.31a8.2 8.2 0 1 1 6.85 3.73Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.64.8-.78.96-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43l-.75-1.8c-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06 4.8 4.8 0 0 0 1 2.55 11 11 0 0 0 4.2 3.7c1.56.68 2.18.74 2.96.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>',
+li:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>',
+ig:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'
+};
+const C={
+github:'https://github.com/amenalseady11',
+whatsapp:'https://wa.me/966506401540',
+waText:'+966 50 640 1540',
+linkedin:'https://www.linkedin.com/in/ameen-naji-927a24191/',
+instagram:'https://www.instagram.com/amenalseady/',
+site:'https://clouds-sa.com'
+};
+const T={
+ar:{dir:'rtl',other:'English',name:'أمين ناجي',
+nav:[['experience','الخبرات'],['projects','المشاريع'],['open-source','أدوات مفتوحة'],['skills','المهارات'],['contact','تواصل']],
+role:'مهندس برمجيات Full‑Stack أول · SaaS وERP وتكامل الأنظمة',
+loc:'جدة، المملكة العربية السعودية',
+sum:'أبرمج منذ 2010 على الويب والجوال وسطح المكتب والأنظمة الخلفية. بنيت أنظمة ERP ومحاسبة وتطبيقات جوال، وأدرت البنية التحتية وعمليات DevOps لفرق في السعودية وعُمان واليمن. أقود اليوم مؤسسة عصر السحب في جدة، وأطوّر منتجي المحاسبي «المتمكن».',
+cta:['شاهد المشاريع','تواصل معي'],tag:'Senior Full‑Stack',
+figs:[['2010','بداية البرمجة الاحترافية'],['6','جهات عمل في 3 دول'],['3','أنظمة ERP ومحاسبة'],['10+','تطبيقات ومنصات منشورة']],
+hExp:'الخبرات العملية',lExp:'من تدريب قواعد البيانات إلى قيادة فرق DevOps وبناء منصات كاملة.',
+hProj:'مشاريع مختارة',lProj:'منتجات بنيتها أو قدت تطويرها، من الفكرة إلى التشغيل.',
+hOss:'أدوات مفتوحة المصدر',lOss:'أدوات عربية مجانية تعمل في المتصفح مباشرة، منشورة على GitHub.',
+hSk:'المهارات التقنية',lSk:'أعمل عبر الطبقات كلها: الواجهة، الخادم، قاعدة البيانات، والبنية التحتية.',
+kEdu:'التعليم',eduT:'بكالوريوس تقنية المعلومات · جامعة صنعاء، 2010',eduD:'مشروع التخرج: التنقيب في البيانات داخل نظام محاسبي («Smart Seller»).',
+kLng:'اللغات',lngT:'العربية: اللغة الأم',lngD:'الإنجليزية: مستوى متوسط، وأستخدمها يوميًا في العمل التقني والتوثيق.',
+hCt:'لنعمل معًا',lCt:'متاح لمشاريع SaaS وERP وتكامل الأنظمة، ولأدوار Senior Full‑Stack.',
+open:'زيارة',code:'الكود',live:'جرّبها',now:'حتى الآن',
+foot:'© 2026 أمين ناجي · صُمّمت هذه الصفحة واستُضيفت على GitHub Pages',
+ct:{github:'GitHub',whatsapp:'واتساب',linkedin:'لينكدإن',instagram:'إنستغرام',site:'عصر السحب'}},
+en:{dir:'ltr',other:'العربية',name:'Ameen Naji',
+nav:[['experience','Experience'],['projects','Projects'],['open-source','Open source'],['skills','Skills'],['contact','Contact']],
+role:'Senior Full‑Stack Software Engineer · SaaS, ERP & API integrations',
+loc:'Jeddah, Saudi Arabia',
+sum:'I have been programming since 2010 across web, mobile, desktop and backend systems. I have built ERP and accounting systems and mobile apps, and run infrastructure and DevOps for teams in Saudi Arabia, Oman and Yemen. Today I lead Clouds Era in Jeddah and develop my accounting product, Motamkn.',
+cta:['See projects','Get in touch'],tag:'Senior Full‑Stack',
+figs:[['2010','Programming professionally since'],['6','Employers in 3 countries'],['3','ERP and accounting systems'],['10+','Apps and platforms shipped']],
+hExp:'Experience',lExp:'From teaching databases to leading DevOps teams and building complete platforms.',
+hProj:'Selected projects',lProj:'Products I built or led, from idea to production.',
+hOss:'Open-source tools',lOss:'Free Arabic tools that run in the browser, published on GitHub.',
+hSk:'Technical skills',lSk:'I work across every layer: front end, back end, database and infrastructure.',
+kEdu:'Education',eduT:'B.Sc. Information Technology · Sanaa University, 2010',eduD:'Graduation project: data mining within an accounting system ("Smart Seller").',
+kLng:'Languages',lngT:'Arabic: native',lngD:'English: intermediate, used daily for technical work and documentation.',
+hCt:'Let\'s work together',lCt:'Open to SaaS, ERP and integration projects, and to Senior Full‑Stack roles.',
+open:'Visit',code:'Code',live:'Try it',now:'Present',
+foot:'© 2026 Ameen Naji · Built and hosted on GitHub Pages',
+ct:{github:'GitHub',whatsapp:'WhatsApp',linkedin:'LinkedIn',instagram:'Instagram',site:'Clouds Era'}}
+};
+const JOBS=[
+{s:2024,e:2026.95,now:1,d:{ar:['يناير 2024','حتى الآن'],en:['Jan 2024','Present']},
+t:{ar:'المدير التنفيذي · مدير DevOps والشبكات',en:'Executive Director · DevOps & Network Manager'},
+o:{ar:'مؤسسة عصر السحب (Clouds Era) · جدة',en:'Clouds Era · Jeddah, Saudi Arabia'},short:'Clouds Era',
+b:{ar:['أقود عمليات DevOps والشبكات وأضمن توفر الأنظمة وأداءها','أشرف على تصميم البنية التحتية ونشرها وتحسينها','أدير فرقًا متعددة التخصصات تقدم حلولًا سحابية وبرمجية','أطبّق خطوط CI/CD لتسريع النشر وتحسين جودته','تقدم المؤسسة كاميرات المراقبة والبوابات وأنظمة الحضور والشبكات وتطوير المواقع والتطبيقات ونظام «المتمكن» المحاسبي'],
+en:['Lead DevOps and network operations for high availability and performance','Oversee infrastructure design, deployment and optimisation','Manage cross-functional teams delivering cloud and software solutions','Implement CI/CD pipelines to speed up and harden deployments','The company provides CCTV, access gates, attendance systems, networking, web and app development, and the Motamkn accounting system']}},
+{s:2021.6,e:2024,d:{ar:['أغسطس 2021','ديسمبر 2023'],en:['Aug 2021','Dec 2023']},
+t:{ar:'مهندس DevOps أول',en:'Senior DevOps Engineer'},
+o:{ar:'السروج للمقاولات وتقنية المعلومات · مسقط، عُمان',en:'Al-Surooj Contracting & IT · Muscat, Oman'},short:'Al-Surooj',
+b:{ar:['صممت وطورت تطبيق «هلا تاكسي» باستخدام Flutter وJava','حسّنت خطوط النشر وقابلية توسع الأنظمة','عملت مع أصحاب العمل لتقديم حلول تتمحور حول المستخدم'],
+en:['Designed and developed the Hala Taxi app with Flutter and Java','Improved deployment pipelines and system scalability','Worked with business stakeholders to deliver user-centred solutions']}},
+{s:2018,e:2022,d:{ar:['يناير 2018','يناير 2022'],en:['Jan 2018','Jan 2022']},
+t:{ar:'مهندس DevOps وشبكات',en:'DevOps & Network Engineer'},
+o:{ar:'B&H للتدقيق · صنعاء، اليمن',en:'B&H Auditing · Sanaa, Yemen'},short:'B&H Auditing',
+b:{ar:['أدرت البنية التحتية وأنظمة الشبكات','حافظت على أمن الأنظمة وتوفرها وأدائها','دعمت تطبيقات المؤسسة وأنظمتها الداخلية'],
+en:['Managed IT infrastructure and network systems','Kept systems secure, available and fast','Supported enterprise applications and internal systems']}},
+{s:2014,e:2021,d:{ar:['يناير 2014','يناير 2021'],en:['Jan 2014','Jan 2021']},
+t:{ar:'أخصائي DevOps ومطوّر أنظمة',en:'DevOps Specialist & Systems Developer'},
+o:{ar:'زينتشر للأنظمة الخاصة · صنعاء، اليمن',en:'Zainture for Special Systems · Sanaa, Yemen'},short:'Zainture',
+b:{ar:['طورت أنظمة ERP: المحاسبة، الصرافة، وإدارة المدارس','بنيت تطبيقات جوال منها 24 Delivery وSTMA Store وBus Ticket','قدت تطوير الأنظمة الخلفية بـ C# وSQL Server','حسّنت كفاءة الأنظمة وقابليتها للتوسع لعمليات الأعمال'],
+en:['Built ERP systems for accounting, currency exchange and school management','Built mobile apps including 24 Delivery, STMA Store and Bus Ticket','Led back-end development with C# and SQL Server','Improved system efficiency and scalability for business operations']}},
+{s:2012,e:2013,d:{ar:['2012','2013'],en:['2012','2013']},
+t:{ar:'مهندس تصميم ودعم شبكات',en:'Network Design & Support Engineer'},
+o:{ar:'شركة دوم لخدمات النفط · صنعاء، اليمن',en:'Dome Oil Services Company · Sanaa, Yemen'},short:'Dome Oil',
+b:{ar:['صممت البنية الشبكية وصنتها','قدمت الدعم الفني وحل المشكلات'],en:['Designed and maintained network infrastructure','Provided technical support and troubleshooting']}},
+{s:2006,e:2010,d:{ar:['2006','2010'],en:['2006','2010']},
+t:{ar:'مدرّب أنظمة تقنية المعلومات',en:'IT Systems Trainer'},
+o:{ar:'المعهد البريطاني الحديث / مركز كامبريدج الأكاديمي · صنعاء',en:'British Modern Institute / Cambridge Academic Center · Sanaa'},short:'Trainer',
+b:{ar:['درّبت على قواعد البيانات (Oracle وSQL Server) والأنظمة المحاسبية وتطوير الويب','أعددت المواد التدريبية لبرامج تقنية المعلومات والبرمجيات'],en:['Taught databases (Oracle, SQL Server), accounting systems and web development','Wrote training material for IT and software courses']}}
+];
+const PROJ=[
+{feat:1,k:{ar:'تطبيق جوال · عُمان',en:'Mobile app · Oman'},t:{ar:'هلا تاكسي',en:'Hala Taxi'},
+p:{ar:'أول تطبيق عُماني شامل (Super App) للتنقل والتوصيل، يخدم الركاب والسائقين والمناديب وأصحاب المطاعم والمتاجر. صممته وطورته من البداية.',en:'The first Omani super-app for rides and delivery, serving riders, drivers, couriers and restaurant and store owners. I designed and developed it from the start.'},
+pts:{ar:['تطبيقات Flutter للعملاء والسائقين','خدمات خلفية بـ Java','خطوط نشر قابلة للتوسع'],en:['Flutter apps for riders and drivers','Java back-end services','Scalable deployment pipelines']},
+s:['Flutter','Dart','Java','CI/CD'],l:[['open','https://htaxi.net/']]},
+{k:{ar:'منصة قانونية · الحج',en:'Legal platform · Hajj'},t:{ar:'درع الحج القانوني',en:'Hajj Shield'},
+p:{ar:'منصة تربط الحجاج بالمحامين، من بلاغ الطوارئ (SOS) حتى إغلاق القضية، مع تطبيقات للحاج ولوحة عمليات وواجهة برمجية.',en:'A platform that connects pilgrims with lawyers, from SOS report to case closure, with pilgrim apps, an operations dashboard and an API.'},
+s:['Flutter','Next.js','Laravel','TypeScript']},
+{k:{ar:'منتج خاص · محاسبة',en:'Own product · Accounting'},t:{ar:'المتمكن',en:'Motamkn'},
+p:{ar:'نظام محاسبي لسطح المكتب للصرافة والحوالات المالية، منتج أملكه وأطوّره.',en:'A desktop accounting system for currency exchange and remittance. A product I own and develop.'},
+s:['C#','.NET','WinForms','SQL Server']},
+{k:{ar:'SaaS · قيد التطوير',en:'SaaS · In progress'},t:{ar:'المتمكن السحابي',en:'Motamkn Cloud'},
+p:{ar:'نظام ERP ومحاسبة سحابي جديد أبنيه من الصفر كمنتج SaaS للمنشآت.',en:'A new cloud ERP and accounting system I am building from scratch as a SaaS product for businesses.'},
+s:['SaaS','ERP','Laravel']},
+{k:{ar:'ذكاء اصطناعي · سلامة',en:'AI · Workplace safety'},t:{ar:'Zero Hazard AI',en:'Zero Hazard AI'},
+p:{ar:'نظام رؤية حاسوبية يرصد مخالفات السلامة من كاميرات المواقع، مثل عدم ارتداء القفازات، ويرسل تنبيهات فورية مصنفة حسب الخطورة.',en:'A computer-vision system that spots safety violations on site cameras, such as missing gloves, and sends instant alerts ranked by severity.'},
+s:['Python','Computer Vision','Alerts']},
+{k:{ar:'موقع شركات · قيد التطوير',en:'Corporate site · In progress'},t:{ar:'ريادة التميز القابضة',en:'Rayadat Al-Tamayuz Holding'},
+p:{ar:'موقع إلكتروني ولوحة تحكم إدارية لمجموعة قابضة تضم 12 شركة.',en:'A website and admin dashboard for a holding group of 12 companies.'},
+s:['Next.js','TypeScript','Admin dashboard']},
+{k:{ar:'تجارة إلكترونية · ذكاء اصطناعي',en:'E-commerce · AI'},t:{ar:'منشئ متاجر سلة',en:'Salla Stores Builder'},
+p:{ar:'منشئ متاجر فوري بالذكاء الاصطناعي لتجار منصة سلة، مع خدمة تولّد خرائط مواقع متوافقة مع معايير Google.',en:'An instant AI store builder for Salla merchants, with a service that generates Google-compliant sitemaps.'},
+s:['TypeScript','Supabase','Vercel'],l:[['live','https://salla-stores.vercel.app'],['code','https://github.com/amenalseady11/sitemap-api']]},
+{k:{ar:'تطبيق جوال',en:'Mobile app'},t:{ar:'متتبع النفقات',en:'Expense Tracker'},
+p:{ar:'تطبيق جوال عربي لتسجيل الدخل والنفقات مع التصنيفات والملخصات الشهرية.',en:'An Arabic mobile app for logging income and expenses, with categories and monthly summaries.'},
+s:['TypeScript','React Native','Drizzle'],l:[['code','https://github.com/amenalseady11/expense-tracker']]},
+{k:{ar:'أنظمة سابقة',en:'Earlier work'},t:{ar:'أنظمة ERP وتطبيقات جوال',en:'ERP systems and mobile apps'},
+p:{ar:'أنظمة محاسبة وصرافة وإدارة مدارس، وتطبيقات 24 Delivery وSTMA Store وBus Ticket.',en:'Accounting, currency-exchange and school-management systems, plus the 24 Delivery, STMA Store and Bus Ticket apps.'},
+s:['C#','SQL Server','Flutter']}
+];
+const OSS=[
+{t:{ar:'منشئ السيرة الذاتية العربية',en:'Arabic CV Builder'},p:{ar:'أنشئ سيرة ذاتية عربية احترافية واطبعها PDF، دون تسجيل.',en:'Build a professional Arabic CV and print it to PDF, no sign-up.'},r:'arabic-cv-builder'},
+{t:{ar:'مولّد ملف GitHub التعريفي',en:'GitHub README Generator (AR)'},p:{ar:'أنشئ ملف README لحسابك في GitHub بواجهة عربية.',en:'Generate a GitHub profile README with an Arabic interface.'},r:'github-readme-generator-ar'},
+{t:{ar:'محوّل التاريخ الهجري',en:'Hijri Date Converter'},p:{ar:'تحويل بين الهجري والميلادي وحساب الأعمار والفروق، مع اختبارات وحدة.',en:'Convert between Hijri and Gregorian dates and work out ages and differences, with unit tests.'},r:'hijri-date-converter'}
+];
+const SK=[
+[{ar:'لغات وأطر العمل',en:'Languages & frameworks'},['TypeScript','JavaScript','React','Next.js','Angular','PHP','Laravel','C#','.NET','ASP.NET','WinForms','Java','Flutter','Dart','Python']],
+[{ar:'قواعد البيانات',en:'Databases'},['PostgreSQL','SQL Server','Oracle','MySQL','Supabase']],
+[{ar:'DevOps والبنية التحتية',en:'DevOps & infrastructure'},['CI/CD','Docker','Vercel','Networking','Information security','CCTV & access control']],
+[{ar:'المجالات',en:'Domains'},['SaaS','ERP','Accounting systems','API integrations','System architecture','Team leadership & training']]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const set=(id,v)=>{$(id).textContent=v};
+const chips=a=>'<div class="chips">'+a.map(x=>'<span>'+esc(x)+'</span>').join('')+'</div>';
+function render(L){
+const t=T[L];
+document.documentElement.lang=L;document.documentElement.dir=t.dir;
+document.title=L==='ar'?'أمين ناجي | مهندس برمجيات Full-Stack':'Ameen Naji | Senior Full-Stack Engineer';
+$('lang').textContent=t.other;
+set('brand',t.name);set('name',t.name);set('role',t.role);set('loc',t.loc);set('sum',t.sum);set('tag',t.tag);
+$('nav').innerHTML=t.nav.map(([h,n])=>'<a href="#'+h+'">'+esc(n)+'</a>').join('');
+$('cta').innerHTML='<a class="btn main" href="#projects">'+esc(t.cta[0])+'</a><a class="btn" href="#contact">'+esc(t.cta[1])+'</a><a class="btn" href="'+C.github+'" rel="noopener">'+I.gh+'GitHub</a>';
+$('figs').innerHTML=t.figs.map(([b,s])=>'<div><b class="ltr">'+esc(b)+'</b><span>'+esc(s)+'</span></div>').join('');
+set('h-exp',t.hExp);set('l-exp',t.lExp);set('h-proj',t.hProj);set('l-proj',t.lProj);set('h-oss',t.hOss);set('l-oss',t.lOss);set('h-sk',t.hSk);set('l-sk',t.lSk);set('h-ct',t.hCt);set('l-ct',t.lCt);
+set('k-edu',t.kEdu);set('edu-t',t.eduT);set('edu-d',t.eduD);set('k-lng',t.kLng);set('lng-t',t.lngT);set('lng-d',t.lngD);
+const A=2006,Z=2027,span=Z-A;
+$('tl').innerHTML=JOBS.map(j=>{const st=(j.s-A)/span*100,w=(j.e-j.s)/span*100;return '<div class="row"><span>'+esc(j.short)+'</span><div class="track"><div class="bar'+(j.now?' now':'')+'" style="inset-inline-start:'+st.toFixed(2)+'%;width:'+w.toFixed(2)+'%"><span class="ltr">'+Math.floor(j.s)+'–'+(j.now?t.now:Math.round(j.e))+'</span></div></div></div>';}).join('')+'<div class="axis ltr" style="direction:'+t.dir+'"><span>2006</span><span>2011</span><span>2016</span><span>2021</span><span>2026</span></div>';
+$('jobs').innerHTML=JOBS.map(j=>'<article class="job"><div class="when"><b>'+esc(j.d[L][0])+' – '+esc(j.d[L][1])+'</b></div><div><h3>'+esc(j.t[L])+'</h3><div class="org">'+esc(j.o[L])+'</div><ul>'+j.b[L].map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div></article>').join('');
+$('proj').innerHTML=PROJ.map(p=>{const links=(p.l||[]).map(([k,u])=>'<a href="'+esc(u)+'" rel="noopener">'+esc(t[k])+'</a>').join('');
+const body='<span class="kind">'+esc(p.k[L])+'</span><h3>'+esc(p.t[L])+'</h3><p>'+esc(p.p[L])+'</p>';
+if(p.feat)return '<article class="card feat"><div style="display:flex;flex-direction:column;gap:10px">'+body+(links?'<div class="links">'+links+'</div>':'')+'</div><div style="display:flex;flex-direction:column;gap:10px"><ul>'+p.pts[L].map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+chips(p.s)+'</div></article>';
+return '<article class="card">'+body+chips(p.s)+(links?'<div class="links">'+links+'</div>':'')+'</article>';}).join('');
+$('oss').innerHTML=OSS.map(o=>'<article class="card"><span class="kind">HTML · CSS · JavaScript</span><h3>'+esc(o.t[L])+'</h3><p>'+esc(o.p[L])+'</p><div class="links"><a href="https://amenalseady11.github.io/'+o.r+'/" rel="noopener">'+esc(t.live)+'</a><a href="https://github.com/amenalseady11/'+o.r+'" rel="noopener">'+esc(t.code)+'</a></div></article>').join('');
+$('sk').innerHTML=SK.map(([h,a])=>'<div><h3>'+esc(h[L])+'</h3>'+chips(a)+'</div>').join('');
+const ct=[['github',I.gh,C.github,'github.com/amenalseady11'],['whatsapp',I.wa,C.whatsapp,C.waText],['linkedin',I.li,C.linkedin,C.linkedin.replace(/^https?:\/\/(www\.)?/,'')],['instagram',I.ig,C.instagram,C.instagram.replace(/^https?:\/\/(www\.)?/,'')],['site',I.web,C.site,'clouds-sa.com']].filter(x=>x[2]);
+$('cl').innerHTML=ct.map(([k,ic,u,s])=>'<a href="'+esc(u)+'" rel="noopener">'+ic+'<span><b>'+esc(t.ct[k])+'</b><small>'+esc(s)+'</small></span></a>').join('');
+set('foot',t.foot);
+try{localStorage.setItem('lang',L)}catch(e){}
+}
+let L='ar';try{const s=localStorage.getItem('lang');if(s==='en'||s==='ar')L=s}catch(e){}
+if(location.hash==='#en')L='en';
+render(L);
+$('lang').addEventListener('click',()=>{L=L==='ar'?'en':'ar';render(L)});
+}
+</script>
+</body>
+</html>
